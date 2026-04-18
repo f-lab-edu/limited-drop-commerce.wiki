@@ -82,23 +82,11 @@ user + product → reservation → order → payment
 
 ---
 
-## 로컬 실행 방법
+## 프로젝트 가이드
 
-
-## 브랜치 전략 / 커밋 컨벤션
-
-GitHub Flow를 사용합니다.
-
-> [브랜치 전략/ 커밋 컨벤션 .md](docs/브랜치전략.md)
-
-## Use case
-
-> [Use case.md](docs/유스케이스.md)
-
-
-## 패키지 구조
-
-도메인 중심 구조를 채택합니다.
-
-> [패키지 구조.md](docs/패키지구조.md)
+- [로컬 실행 가이드](https://github.com/f-lab-edu/limited-drop-commerce/wiki/%EB%A1%9C%EC%BB%AC-%EC%8B%A4%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [브랜치 전략 & 커밋 컨벤션](https://github.com/f-lab-edu/limited-drop-commerce/wiki/Branch-(GitHub-Flow))
+- [Use case](https://github.com/f-lab-edu/limited-drop-commerce/wiki/Usecase)
+- [Package](https://github.com/f-lab-edu/limited-drop-commerce/wiki/Package)
+- [Exception](https://github.com/f-lab-edu/limited-drop-commerce/wiki/%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
