@@ -66,14 +66,6 @@ Kafka
 
 ---
 
-## 패키지 구조
-
-도메인 중심 구조를 채택합니다.
-
-> [패키지 구조.md](docs/패키지구조.md)
-
----
-
 ## 도메인 관계
 
 ```
@@ -92,31 +84,6 @@ user + product → reservation → order → payment
 
 ## 로컬 실행 방법
 
-**사전 요구사항**
-
-- Docker & Docker Compose
-- Java 21
-
-**실행**
-
-```bash
-# 인프라 실행 (MySQL)
-docker-compose up -d mysql
-
-# 애플리케이션 실행
-./gradlew bootRun
-```
-
-**테스트**
-
-```bash
-./gradlew test
-```
-
-> 테스트는 Testcontainers를 사용하여 별도의 DB 설정 없이 실행됩니다.
-
-
----
 
 ## 브랜치 전략 / 커밋 컨벤션
 
@@ -127,4 +94,11 @@ GitHub Flow를 사용합니다.
 ## Use case
 
 > [Use case.md](docs/유스케이스.md)
+
+
+## 패키지 구조
+
+도메인 중심 구조를 채택합니다.
+
+> [패키지 구조.md](docs/패키지구조.md)
 
